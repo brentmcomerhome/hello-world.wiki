@@ -17,3 +17,7 @@ Started a project
 Additional setup
 1. Add an SSH key
 1. Change settings to require pull request
+
+Test Pull request change
+1. Create newbranch in GitHub UI
+1. Checkout newbranch local
