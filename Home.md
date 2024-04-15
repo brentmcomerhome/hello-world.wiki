@@ -13,3 +13,5 @@ Started a project
 1. Cloned the hello-world.wiki locally from the CLI
 1. Created a new branch using CLI
 1. Pushed changes to the repository
+
+1. Add an SSH key
