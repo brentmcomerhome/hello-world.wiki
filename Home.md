@@ -7,3 +7,9 @@ So far I have:
 1. Installed Homebrew
 1. Installed Git
    * Added Git to my path
+1. Installed VScode
+
+Started a project
+1. Cloned the hello-world.wiki locally from the CLI
+1. Created a new branch using CLI
+1. Pushed changes to the repository
