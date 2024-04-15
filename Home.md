@@ -21,3 +21,4 @@ Additional setup
 Test Pull request change
 1. Create newbranch in GitHub UI
 1. Checkout newbranch local
+1. Make a change to newbranch local
