@@ -14,4 +14,6 @@ Started a project
 1. Created a new branch using CLI
 1. Pushed changes to the repository
 
+Additional setup
 1. Add an SSH key
+1. Change settings to require pull request
